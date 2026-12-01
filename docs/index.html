@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مساعد تشخيص أعطال العربية</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="logo">🚗</div><h1>مساعد تشخيص أعطال العربية</h1><p>نظام خبير بيحلل الأعراض ويحدد العطل المحتمل بنسبة ثقة</p><div class="chips"><span>24 عرض</span><span>14 عطل</span><span>25 قاعدة</span></div></header>
+<main>
+<div class="tb"><b>اختار الأعراض اللي ظاهرة على عربيتك</b><span id="cnt">0 أعراض مختارة</span></div>
+<div id="qs"></div>
+<div class="actions"><button id="go">🔍 شخّص العطل</button><button id="reset" class="ghost">إعادة ضبط</button></div>
+<div id="out"></div>
+<footer>Expert System · Forward Chaining · Certainty Factors</footer>
+</main>
+<script src="knowledge.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
